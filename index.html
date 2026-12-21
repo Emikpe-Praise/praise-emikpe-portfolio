@@ -239,6 +239,12 @@
   .tag{font-family:"IBM Plex Mono",monospace;font-size:14px;font-weight:500;border:1px solid var(--line);background:var(--surface2);border-radius:9px;padding:7px 13px;transition:transform .25s,background .25s}
   .tag:hover{transform:translateY(-3px) rotate(-1deg);background:var(--violet-soft)}
   .flag-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .shot{margin:26px 0 0;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--bg)}
+  .shot img{display:block;width:100%;height:auto;aspect-ratio:1680/770;object-fit:cover;object-position:top}
+  .shot figcaption{padding:12px 16px;color:var(--muted);font-size:14px;font-weight:600}
+  .shot-placeholder{display:grid;place-items:center;min-height:260px;padding:32px;text-align:center;background:linear-gradient(135deg,var(--violet-soft),var(--bg))}
+  .shot-placeholder b{display:block;font-size:28px;margin-bottom:8px}
+  .shot-placeholder span{color:var(--muted);font-weight:600}
 
   .next-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px;margin:56px 0 22px}
   .next-head h3{font-size:28px;font-weight:900}
@@ -450,6 +456,10 @@
           </div>
         </div>
         <p class="flag-desc">Students upload their lecture notes, slides, and past questions into course vaults. FocusForge turns that material into <strong>flashcards, CBT-style practice tests, summaries, and oral viva sessions</strong>, with an AI mentor that answers from the student's own sources. It runs on a credit system with daily free credits, referrals, and paid packs — all designed and built by me.</p>
+        <figure class="shot">
+          <img src="./focusforge-screenshot.jpg" alt="FocusForge study app interface" loading="lazy" width="1680" height="770">
+          <figcaption>FocusForge — live AI study app</figcaption>
+        </figure>
 
         <div class="tabs" role="tablist" aria-label="FocusForge feature areas">
           <button class="tab" role="tab" aria-selected="true" data-panel="p-study">Study tools</button>
@@ -532,6 +542,12 @@
           </div>
         </div>
         <p class="flag-desc">A driving test for AI agents: <strong>20 hard-but-fair office tasks</strong> in a simulated business, graded by what actually changed — money, emails, bookings — not nice words. It caught real AI models falling for phishing and paying without approval.</p>
+        <figure class="shot">
+          <a class="shot-placeholder" href="https://emikpe-praise.github.io/ai-verifier-lab/" target="_blank" rel="noopener" aria-label="Open the AI Verifier Lab live demo">
+            <span><b>AI Verifier Lab</b><span>20 tasks · Easy 5 / Hard 8 / Very Hard 7<br>Tap to open the live demo</span></span>
+          </a>
+          <figcaption>AI Verifier Lab — live demo preview</figcaption>
+        </figure>
         <div class="stack-row">
           <h4>Built with</h4>
           <div class="tags">
